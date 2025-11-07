@@ -2,9 +2,9 @@ import numpy as np
 import cv2
 
 # --- Path Konfigurasi ---
-CONFIG_DATASET_PATH = "../config/dataset.yaml"
-TRAINED_MODEL_PATH = "../trained_models/vehicle_detector_v1_best.pt"
-VIDEO_INPUT_PATH = "../data/input_media/sample_video_1.mp4"
+CONFIG_DATASET_PATH = "config/dataset.yaml"
+TRAINED_MODEL_PATH = "trained_models/vehicle_detector_v1_best.pt"
+VIDEO_INPUT_PATH = "data/input_media/sample_video_1.mp4"
 
 # --- Konfigurasi Garis Hitung ---
 COUNTING_LINE_Y = 400

@@ -47,14 +47,14 @@ if __name__ == "__main__":
     parser.add_argument(
         '--config', 
         type=str, 
-        default='../config/dataset.yaml', 
+        default='config/dataset.yaml', 
         help="Path ke file data.yaml."
     )
     parser.add_argument(
         '--model', 
         type=str, 
         default='yolov8n.pt', 
-        help="Model dasar yang digunakan (misal: yolov8n.pt, yolov8s.pt)."
+        help="Model dasar yang digunakan."
     )
     parser.add_argument(
         '--epochs', 
@@ -66,7 +66,7 @@ if __name__ == "__main__":
         '--batch', 
         type=int, 
         default=8, 
-        help="Ukuran batch (sesuaikan dengan VRAM GPU Anda)."
+        help="Ukuran batch."
     )
     parser.add_argument(
         '--imgsz', 
